@@ -1,10 +1,12 @@
-# Codetoreum - AI Agent Orchestration Platform
+# Codetoreum
 
-Codetoreum is an AI agent orchestration platform that automates software development workflows using specialized AI agents. The system integrates with GitHub for work item management and uses Claude Code for agent execution in containerized environments.
+Codetoreum runs specialized AI coding agents against a software project's GitHub issues: it picks up work items, runs Claude Code in containers to do each step, and records every step as an event you can inspect. It is for developers experimenting with agent-driven development workflows who want to see, test and replay what the agents did, and it is the successor to [Switchyard](https://github.com/tinkermonkey/switchyard), rebuilt around ports and adapters so the whole workflow can run in simulation.
+
+It is an experiment, not a finished product: expect rough edges.
 
 ## Overview
 
-This project implements a **Gen 2 Hexagonal Architecture** with event sourcing, designed for:
+Codetoreum is built with a hexagonal (ports and adapters) architecture and event sourcing, aiming for:
 - **Testability**: Full end-to-end testing without external services via simulation mode
 - **Observability**: Event sourcing provides complete audit trail
 - **Extensibility**: Plugin architecture for ticket systems and LLM providers
@@ -66,9 +68,10 @@ codetoreum/
 │   ├── unit/               # Unit tests (domain models)
 │   ├── integration/        # Integration tests (with mock adapters)
 │   └── simulation/         # Full workflow simulation tests
-├── docs/                   # Additional documentation
+├── frontend/               # Web dashboard (React, Vite)
+├── scenarios/              # Simulation scenarios
 └── documentation/          # Design documentation
-    ├── architecture/       # Gen 2 architecture specifications
+    ├── architecture/       # Architecture specifications
     ├── implementations/    # Implementation guides and production bootstrap
     └── templates/          # Documentation templates
 ```
@@ -85,7 +88,7 @@ codetoreum/
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/tinkermonkey/codetoreum.git
    cd codetoreum
    ```
 
@@ -127,6 +130,36 @@ codetoreum/
    ```
 
    Without a persistent secret key in production, all JWT tokens will be invalidated on server restart.
+
+   `.env.production.example` documents every variable a production deployment needs (GitHub token or GitHub App, Claude credentials). Check them with:
+   ```bash
+   poetry run codetoreum validate-credentials
+   ```
+
+### Run it
+
+**In simulation** (no GitHub, Claude or Docker needed): mock adapters stand in for them, so you can watch a whole workflow run.
+```bash
+poetry run codetoreum simulation-server --scenario demo --port 8000
+```
+`codetoreum simulation-server --help` lists the scenarios and options.
+
+**Against real services**, with Docker Compose (the orchestrator on port 8000, plus PostgreSQL, Redis, Elasticsearch and an OpenTelemetry collector):
+```bash
+docker-compose up -d
+```
+or the server alone, with those services already running:
+```bash
+poetry run codetoreum-server --host 127.0.0.1 --port 8000
+```
+The REST API takes a JWT bearer token (`Authorization: Bearer <token>`). Deployment details are in `documentation/deployment/README.md`, and GitHub App setup in `documentation/deployment/GITHUB_APP_SETUP.md`.
+
+**The web dashboard**, against an API on `http://localhost:8000`:
+```bash
+cd frontend
+npm install
+npm run dev    # http://localhost:3010
+```
 
 ### Development Setup
 
@@ -183,9 +216,6 @@ poetry run pytest -m simulation
 
 # Run with coverage report
 poetry run pytest --cov=src --cov-report=term-missing
-
-# Run tests in watch mode
-poetry run pytest-watch
 ```
 
 ### Test Markers
@@ -206,7 +236,7 @@ poetry run pytest-watch
 ### 2. Event Sourcing
 - All state changes emit domain events
 - Complete audit trail for debugging and replay
-- Event store using Elasticsearch + Redis
+- Events stored in Elasticsearch; Redis carries the event bus and locks
 
 ### 3. Testability
 - **Simulation mode** allows full end-to-end testing without external services
@@ -239,13 +269,15 @@ See `documentation/` for complete architecture and implementation documentation:
 - **Language**: Python 3.11+
 - **Web Framework**: FastAPI
 - **ORM**: SQLAlchemy
-- **Databases**: PostgreSQL (config), Redis (event store)
+- **Databases**: PostgreSQL (config), Elasticsearch (event store), Redis (event bus and locks)
 - **Container Runtime**: Docker
 - **Testing**: pytest, pytest-asyncio, testcontainers
 - **Linting**: ruff, black, mypy
 - **Dependency Management**: Poetry
 
 ## Contributing
+
+Issues and pull requests are welcome at [tinkermonkey/codetoreum](https://github.com/tinkermonkey/codetoreum/issues). For a change:
 
 1. Create a feature branch
 2. Write tests first (TDD approach)
@@ -256,12 +288,4 @@ See `documentation/` for complete architecture and implementation documentation:
 
 ## License
 
-[To be determined]
-
-## Contact
-
-For questions or issues, please refer to the project documentation or open an issue.
-
----
-
-*Generated with Claude Code - AI-assisted development platform*
+MIT. See [LICENSE](LICENSE).
