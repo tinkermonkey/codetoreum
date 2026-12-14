@@ -96,13 +96,13 @@ clean: ## Clean up generated files
 	find . -type f -name "*.pyc" -delete 2>/dev/null || true
 	@echo "$(GREEN)Cleanup complete$(NC)"
 
-dev: ## Run development server with auto-reload
-	@echo "$(BLUE)Starting development server...$(NC)"
-	poetry run uvicorn src.main:app --reload --host 0.0.0.0 --port 8000
+dev: ## Run the simulation server (mock GitHub, Claude and Docker) on port 8000
+	@echo "$(BLUE)Starting simulation server...$(NC)"
+	poetry run codetoreum simulation-server --scenario demo --port 8000
 
-run: ## Run production server
+run: ## Run the orchestrator against real services on port 8000
 	@echo "$(BLUE)Starting production server...$(NC)"
-	poetry run uvicorn src.main:app --host 0.0.0.0 --port 8000 --workers 4
+	poetry run codetoreum-server --host 0.0.0.0 --port 8000
 
 shell: ## Open Poetry shell
 	@echo "$(BLUE)Opening Poetry shell...$(NC)"
@@ -128,12 +128,3 @@ validate: lint type-check test ## Run all validation checks (lint, type-check, t
 
 ci: format-check lint type-check test-cov ## Run CI pipeline locally
 	@echo "$(GREEN)CI pipeline completed successfully!$(NC)"
-
-.PHONY: docs
-docs: ## Build documentation
-	@echo "$(BLUE)Building documentation...$(NC)"
-	poetry run mkdocs build
-
-docs-serve: ## Serve documentation locally
-	@echo "$(BLUE)Serving documentation at http://localhost:8001$(NC)"
-	poetry run mkdocs serve -a localhost:8001
