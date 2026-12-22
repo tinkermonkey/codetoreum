@@ -1,9 +1,8 @@
 version: 0.1.0
 schema: documentation-robotics-v1
-cli_version: 0.1.3
-spec_version: 0.8.4
+cli_version: 0.23.0
+spec_version: 0.21.0
 created: 2026-05-08T10:23:47.104Z
-updated: 2026-05-11T22:23:06.945Z
 project:
   name: codetoreum
   description: Adaptable code orchestration
@@ -15,109 +14,63 @@ layers:
     name: Motivation
     path: documentation-robotics/model/01_motivation/
     enabled: true
-    elements:
-      assessment: 2
-      constraint: 4
-      driver: 3
-      goal: 4
-      principle: 4
-      requirement: 3
   business:
     order: 2
     name: Business
     path: documentation-robotics/model/02_business/
     enabled: true
-    elements:
-      businessactor: 2
-      businessfunction: 1
-      businessrole: 1
-      businessservice: 6
-  security:
+  product:
     order: 3
-    name: Security
-    path: documentation-robotics/model/03_security/
+    name: Product
+    path: documentation-robotics/model/03_product/
     enabled: true
-    elements:
-      actor: 4
-      role: 4
-      securitypolicy: 6
-      threat: 4
-  application:
+  security:
     order: 4
-    name: Application
-    path: documentation-robotics/model/04_application/
+    name: Security
+    path: documentation-robotics/model/04_security/
     enabled: true
-    elements:
-      applicationcomponent: 11
-      applicationfunction: 1
-      applicationinterface: 59
-      applicationservice: 22
-  technology:
+  application:
     order: 5
-    name: Technology
-    path: documentation-robotics/model/05_technology/
+    name: Application
+    path: documentation-robotics/model/05_application/
     enabled: true
-    elements:
-      systemsoftware: 24
-  api:
+  technology:
     order: 6
-    name: Api
-    path: documentation-robotics/model/06_api/
+    name: Technology
+    path: documentation-robotics/model/06_technology/
     enabled: true
-    elements:
-      operation: 110
-  data-model:
+  api:
     order: 7
-    name: Data model
-    path: documentation-robotics/model/07_data-model/
+    name: Api
+    path: documentation-robotics/model/07_api/
     enabled: true
-    elements:
-      objectschema: 50
-      schemadefinition: 25
-  data-store:
+  data-model:
     order: 8
-    name: Data store
-    path: documentation-robotics/model/08_data-store/
+    name: Data model
+    path: documentation-robotics/model/08_data-model/
     enabled: true
-    elements:
-      collection: 3
-      database: 9
-      namespace: 4
-  ux:
+  data-store:
     order: 9
-    name: Ux
-    path: documentation-robotics/model/09_ux/
+    name: Data store
+    path: documentation-robotics/model/09_data-store/
     enabled: true
-    elements:
-      librarycomponent: 5
-      view: 8
-  navigation:
+  ux:
     order: 10
-    name: Navigation
-    path: documentation-robotics/model/10_navigation/
+    name: Ux
+    path: documentation-robotics/model/10_ux/
     enabled: true
-    elements:
-      navigationflow: 1
-      route: 7
-  apm:
+  navigation:
     order: 11
-    name: Apm
-    path: documentation-robotics/model/11_apm/
+    name: Navigation
+    path: documentation-robotics/model/11_navigation/
     enabled: true
-    elements:
-      dashboard: 2
-      instrumentationconfig: 1
-      logconfiguration: 1
-      metricinstrument: 6
-      span: 6
-      traceconfiguration: 1
-  testing:
+  apm:
     order: 12
-    name: Testing
-    path: documentation-robotics/model/12_testing/
+    name: Apm
+    path: documentation-robotics/model/12_apm/
     enabled: true
-    elements:
-      coveragerequirement: 2
-      testcasesketch: 28
-      testcoveragemodel: 15
-      testcoveragetarget: 42
+  testing:
+    order: 13
+    name: Testing
+    path: documentation-robotics/model/13_testing/
+    enabled: true
