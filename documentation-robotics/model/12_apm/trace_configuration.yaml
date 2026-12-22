@@ -5,8 +5,7 @@ apm.traceconfiguration.open-telemetry-setup:
   type: traceconfiguration
   layer_id: apm
   name: OpenTelemetry Setup
-  description: OTLP exporter configuration for Jaeger integration with sampling
-    and resource attribution
+  description: OTLP exporter configuration for Jaeger integration with sampling and resource attribution
   source_reference:
     provenance: extracted
     locations:

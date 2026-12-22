@@ -5,8 +5,7 @@ business.businessactor.ai-agent:
   type: businessactor
   layer_id: business
   name: AI Agent
-  description: Specialized AI agent that autonomously executes software
-    development tasks within isolated containers
+  description: Specialized AI agent that autonomously executes software development tasks within isolated containers
   source_reference:
     provenance: extracted
     locations:
@@ -23,8 +22,7 @@ business.businessactor.developer:
   type: businessactor
   layer_id: business
   name: Developer
-  description: Software developer who creates work items, reviews AI agent
-    outputs, and configures workflows
+  description: Software developer who creates work items, reviews AI agent outputs, and configures workflows
   source_reference:
     provenance: inferred
   metadata:

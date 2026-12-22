@@ -5,14 +5,15 @@ apm.instrumentationconfig.auto-instrumentation-setup:
   type: instrumentationconfig
   layer_id: apm
   name: Auto-Instrumentation Setup
-  description: Automatic instrumentation for SQLAlchemy, Redis, and HTTP clients
-    via OpenTelemetry hooks
+  description: Automatic instrumentation for SQLAlchemy, Redis, and HTTP clients via OpenTelemetry hooks
   source_reference:
     provenance: extracted
     locations:
       - file: src/codetoreum/infrastructure/observability/auto_instrument.py
         symbol: setup_library_instrumentation
   metadata:
-    created_at: 2026-05-08T11:07:42.338Z
-    updated_at: 2026-05-08T11:07:42.339Z
+    created_at: 2026-05-08 11:07:42.338000+00:00
+    updated_at: 2026-05-08 11:07:42.339000+00:00
     version: 1
+  attributes:
+    type: automatic

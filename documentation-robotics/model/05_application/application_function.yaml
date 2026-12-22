@@ -5,11 +5,7 @@ application.applicationfunction.ci-result-conversion:
   type: applicationfunction
   layer_id: application
   name: CI Result Conversion
-  description: Pure conversion function that transforms ICIPipelineService
-    CIRunResult objects into RepairTestResult domain objects for repair cycle
-    aggregation. Maps CI check failures to RepairTestFailure with file='ci' to
-    enable systemic analysis integration. Supports optional SimulationClock
-    injection for deterministic time in tests.
+  description: Pure conversion function that transforms ICIPipelineService CIRunResult objects into RepairTestResult domain objects for repair cycle aggregation. Maps CI check failures to RepairTestFailure with file='ci' to enable systemic analysis integration. Supports optional SimulationClock injection for deterministic time in tests.
   source_reference:
     provenance: extracted
     locations:

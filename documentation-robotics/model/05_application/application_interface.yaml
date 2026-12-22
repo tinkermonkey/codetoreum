@@ -1,3 +1,23 @@
+application.applicationinterface.iactive-workflow-run-registry:
+  id: e1c57107-3f2b-4be0-99cc-4b652c8a5dd7
+  path: application.applicationinterface.iactive-workflow-run-registry
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IActiveWorkflowRunRegistry
+  description: Output port for tracking active workflow runs per work item, preventing duplicate concurrent executions
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/active_workflow_run_registry.py
+        symbol: IActiveWorkflowRunRegistry
+  metadata:
+    created_at: 2026-05-08T12:08:34.879Z
+    updated_at: 2026-05-08T12:08:34.879Z
+    version: 1
 application.applicationinterface.iagent-command-port:
   id: 0d552305-c6b7-485d-b6b8-545e403ae689
   path: application.applicationinterface.iagent-command-port
@@ -18,6 +38,46 @@ application.applicationinterface.iagent-command-port:
     created_at: 2026-05-08T12:07:57.614Z
     updated_at: 2026-05-08T12:07:57.614Z
     version: 1
+application.applicationinterface.iagent-container-recovery-service:
+  id: 0458a57a-0f4d-4402-85bb-3f82945fbe58
+  path: application.applicationinterface.iagent-container-recovery-service
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IAgentContainerRecoveryService
+  description: Output port for container recovery operations including detecting and recovering from failed agent containers
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/container_recovery.py
+        symbol: IAgentContainerRecoveryService
+  metadata:
+    created_at: 2026-05-08T12:08:44.493Z
+    updated_at: 2026-05-08T12:08:44.493Z
+    version: 1
+application.applicationinterface.iagent-executor:
+  id: da1c585b-b5b6-4400-a53c-f014a610718b
+  path: application.applicationinterface.iagent-executor
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IAgentExecutor
+  description: Output port for triggering and managing agent execution within containerized environments
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/agent_executor.py
+        symbol: IAgentExecutor
+  metadata:
+    created_at: 2026-05-08T12:08:35.246Z
+    updated_at: 2026-05-08T12:08:35.246Z
+    version: 1
 application.applicationinterface.iagent-query-port:
   id: a0a14fa5-2031-483d-abe3-d10f380ef748
   path: application.applicationinterface.iagent-query-port
@@ -37,6 +97,26 @@ application.applicationinterface.iagent-query-port:
   metadata:
     created_at: 2026-05-08T12:07:57.949Z
     updated_at: 2026-05-08T12:07:57.949Z
+    version: 1
+application.applicationinterface.iagent-repository:
+  id: 10a21811-594a-46df-91dd-8c466948eed9
+  path: application.applicationinterface.iagent-repository
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IAgentRepository
+  description: Output port repository interface for Agent domain objects, providing CRUD access to agent definitions
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/agent_repository.py
+        symbol: IAgentRepository
+  metadata:
+    created_at: 2026-05-08T12:08:35.615Z
+    updated_at: 2026-05-08T12:08:35.615Z
     version: 1
 application.applicationinterface.iaudit-query-port:
   id: 7f17377b-a65e-4abb-a04c-11e3cedcc2d6
@@ -77,366 +157,6 @@ application.applicationinterface.iauthentication-port:
   metadata:
     created_at: 2026-05-08T12:07:58.624Z
     updated_at: 2026-05-08T12:07:58.624Z
-    version: 1
-application.applicationinterface.iconfiguration-command-port:
-  id: 0b220b8b-c6cd-440c-a549-c60cd4dc0b8c
-  path: application.applicationinterface.iconfiguration-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IConfigurationCommandPort
-  description: Input port for configuration commands including creating, updating, and deleting configuration entries
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/config_command.py
-        symbol: IConfigurationCommandPort
-  metadata:
-    created_at: 2026-05-08T12:07:58.951Z
-    updated_at: 2026-05-08T12:07:58.951Z
-    version: 1
-application.applicationinterface.iconfiguration-query-port:
-  id: 85f1310a-9d3a-43f5-9ee2-3390f7be07a0
-  path: application.applicationinterface.iconfiguration-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IConfigurationQueryPort
-  description: Input port for configuration queries including retrieving project and workflow configuration
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/config_query.py
-        symbol: IConfigurationQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:04.877Z
-    updated_at: 2026-05-08T12:08:04.877Z
-    version: 1
-application.applicationinterface.iconversational-loop-service:
-  id: 90669ab8-5306-4f6c-b7b1-e71b9668905d
-  path: application.applicationinterface.iconversational-loop-service
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IConversationalLoopService
-  description: Application service port for orchestrating conversational feedback loops between agents and reviewers
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/conversational_loop_service.py
-        symbol: IConversationalLoopService
-  metadata:
-    created_at: 2026-05-08T12:08:05.220Z
-    updated_at: 2026-05-08T12:08:05.220Z
-    version: 1
-application.applicationinterface.iexecution-command-port:
-  id: 9cd2b1bc-af8b-42da-be6a-b8ada88afedc
-  path: application.applicationinterface.iexecution-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IExecutionCommandPort
-  description: Input port for execution commands including starting, stopping, and managing agent executions
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/execution_command.py
-        symbol: IExecutionCommandPort
-  metadata:
-    created_at: 2026-05-08T12:08:05.558Z
-    updated_at: 2026-05-08T12:08:05.558Z
-    version: 1
-application.applicationinterface.iexecution-query-port:
-  id: 5040edb1-21c2-452a-ac1a-2cae78308e34
-  path: application.applicationinterface.iexecution-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IExecutionQueryPort
-  description: Input port for execution queries including retrieving execution status and history
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/execution_query.py
-        symbol: IExecutionQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:05.900Z
-    updated_at: 2026-05-08T12:08:05.900Z
-    version: 1
-application.applicationinterface.imetrics-query-port:
-  id: fe48af11-1041-42cc-9d9f-75ac3d114829
-  path: application.applicationinterface.imetrics-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IMetricsQueryPort
-  description: Input port for metrics queries including system performance and integration status metrics
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/metrics_query.py
-        symbol: IMetricsQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:06.244Z
-    updated_at: 2026-05-08T12:08:06.244Z
-    version: 1
-application.applicationinterface.iorchestration-command-port:
-  id: 99a60a1b-08d9-404c-b7d6-61012e42cf49
-  path: application.applicationinterface.iorchestration-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IOrchestrationCommandPort
-  description: Input port for orchestration commands including triggering workflow executions and board reconciliation
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/orchestration_command.py
-        symbol: IOrchestrationCommandPort
-  metadata:
-    created_at: 2026-05-08T12:08:12.054Z
-    updated_at: 2026-05-08T12:08:12.054Z
-    version: 1
-application.applicationinterface.itask-query-port:
-  id: 7f998e68-6dfc-45c8-ad1f-7da870fc3076
-  path: application.applicationinterface.itask-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: ITaskQueryPort
-  description: Input port for task and execution queries including agent task status and queue position
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/task_query.py
-        symbol: ITaskQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:12.395Z
-    updated_at: 2026-05-08T12:08:12.395Z
-    version: 1
-application.applicationinterface.iworkflow-command-port:
-  id: 8814d355-953a-4889-a7f4-6631400daddb
-  path: application.applicationinterface.iworkflow-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkflowCommandPort
-  description: Input port for workflow commands including creating, starting, and transitioning workflow instances
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/workflow_command.py
-        symbol: IWorkflowCommandPort
-  metadata:
-    created_at: 2026-05-08T12:08:12.742Z
-    updated_at: 2026-05-08T12:08:12.742Z
-    version: 1
-application.applicationinterface.iworkflow-definition-command-port:
-  id: 8e3c5a06-f9c0-484f-be0b-50f643337386
-  path: application.applicationinterface.iworkflow-definition-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkflowDefinitionCommandPort
-  description: Input port for workflow definition commands including creating and updating workflow templates
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/workflow_definition_command.py
-        symbol: IWorkflowDefinitionCommandPort
-  metadata:
-    created_at: 2026-05-08T12:08:13.082Z
-    updated_at: 2026-05-08T12:08:13.082Z
-    version: 1
-application.applicationinterface.iworkflow-query-port:
-  id: 8e5af39b-c94d-460e-b3ca-c31f190a7c22
-  path: application.applicationinterface.iworkflow-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkflowQueryPort
-  description: Input port for workflow queries including retrieving workflow definitions and active instances
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/workflow_query.py
-        symbol: IWorkflowQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:13.431Z
-    updated_at: 2026-05-08T12:08:13.431Z
-    version: 1
-application.applicationinterface.iworkflow-run-query-port:
-  id: 867d2b5b-6da1-4295-864f-43b5100a5c54
-  path: application.applicationinterface.iworkflow-run-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkflowRunQueryPort
-  description: Input port for workflow run queries including retrieving run history and execution details
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/workflow_run_query.py
-        symbol: IWorkflowRunQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:18.468Z
-    updated_at: 2026-05-08T12:08:18.468Z
-    version: 1
-application.applicationinterface.iwork-item-command-port:
-  id: 1dbdb82b-fc9a-4db4-a65f-178d6b2289b8
-  path: application.applicationinterface.iwork-item-command-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkItemCommandPort
-  description: Input port for work item commands including creating, updating, and transitioning work items
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/work_item_command.py
-        symbol: IWorkItemCommandPort
-  metadata:
-    created_at: 2026-05-08T12:08:18.835Z
-    updated_at: 2026-05-08T12:08:18.835Z
-    version: 1
-application.applicationinterface.iwork-item-query-port:
-  id: d74d1a1d-5c90-43cc-bc30-baeebdb5fb47
-  path: application.applicationinterface.iwork-item-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkItemQueryPort
-  description: Input port for work item queries including retrieving work item details and status
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/work_item_query.py
-        symbol: IWorkItemQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:19.196Z
-    updated_at: 2026-05-08T12:08:19.196Z
-    version: 1
-application.applicationinterface.iworkspace-query-port:
-  id: d9099ab1-52bb-4898-9dec-8548086e322a
-  path: application.applicationinterface.iworkspace-query-port
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IWorkspaceQueryPort
-  description: Input port for workspace queries including retrieving container workspace status and assignments
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/input/workspace_query.py
-        symbol: IWorkspaceQueryPort
-  metadata:
-    created_at: 2026-05-08T12:08:19.644Z
-    updated_at: 2026-05-08T12:08:19.644Z
-    version: 1
-application.applicationinterface.iactive-workflow-run-registry:
-  id: e1c57107-3f2b-4be0-99cc-4b652c8a5dd7
-  path: application.applicationinterface.iactive-workflow-run-registry
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IActiveWorkflowRunRegistry
-  description: Output port for tracking active workflow runs per work item, preventing duplicate concurrent executions
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/output/active_workflow_run_registry.py
-        symbol: IActiveWorkflowRunRegistry
-  metadata:
-    created_at: 2026-05-08T12:08:34.879Z
-    updated_at: 2026-05-08T12:08:34.879Z
-    version: 1
-application.applicationinterface.iagent-executor:
-  id: da1c585b-b5b6-4400-a53c-f014a610718b
-  path: application.applicationinterface.iagent-executor
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IAgentExecutor
-  description: Output port for triggering and managing agent execution within containerized environments
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/output/agent_executor.py
-        symbol: IAgentExecutor
-  metadata:
-    created_at: 2026-05-08T12:08:35.246Z
-    updated_at: 2026-05-08T12:08:35.246Z
-    version: 1
-application.applicationinterface.iagent-repository:
-  id: 10a21811-594a-46df-91dd-8c466948eed9
-  path: application.applicationinterface.iagent-repository
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IAgentRepository
-  description: Output port repository interface for Agent domain objects, providing CRUD access to agent definitions
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/output/agent_repository.py
-        symbol: IAgentRepository
-  metadata:
-    created_at: 2026-05-08T12:08:35.615Z
-    updated_at: 2026-05-08T12:08:35.615Z
     version: 1
 application.applicationinterface.iboard-service:
   id: 995ed439-b1c3-4ab8-a19e-f5d000727f8b
@@ -538,6 +258,46 @@ application.applicationinterface.iconfig-store:
     created_at: 2026-05-08T12:08:43.716Z
     updated_at: 2026-05-08T12:08:43.716Z
     version: 1
+application.applicationinterface.iconfiguration-command-port:
+  id: 0b220b8b-c6cd-440c-a549-c60cd4dc0b8c
+  path: application.applicationinterface.iconfiguration-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IConfigurationCommandPort
+  description: Input port for configuration commands including creating, updating, and deleting configuration entries
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/config_command.py
+        symbol: IConfigurationCommandPort
+  metadata:
+    created_at: 2026-05-08T12:07:58.951Z
+    updated_at: 2026-05-08T12:07:58.951Z
+    version: 1
+application.applicationinterface.iconfiguration-query-port:
+  id: 85f1310a-9d3a-43f5-9ee2-3390f7be07a0
+  path: application.applicationinterface.iconfiguration-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IConfigurationQueryPort
+  description: Input port for configuration queries including retrieving project and workflow configuration
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/config_query.py
+        symbol: IConfigurationQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:04.877Z
+    updated_at: 2026-05-08T12:08:04.877Z
+    version: 1
 application.applicationinterface.icontainer:
   id: 40edf8d5-8138-4561-9586-aaa22cb458b4
   path: application.applicationinterface.icontainer
@@ -558,25 +318,25 @@ application.applicationinterface.icontainer:
     created_at: 2026-05-08T12:08:44.106Z
     updated_at: 2026-05-08T12:08:44.106Z
     version: 1
-application.applicationinterface.iagent-container-recovery-service:
-  id: 0458a57a-0f4d-4402-85bb-3f82945fbe58
-  path: application.applicationinterface.iagent-container-recovery-service
+application.applicationinterface.iconversational-loop-service:
+  id: 90669ab8-5306-4f6c-b7b1-e71b9668905d
+  path: application.applicationinterface.iconversational-loop-service
   spec_node_id: application.applicationinterface
   type: applicationinterface
   layer_id: application
-  name: IAgentContainerRecoveryService
-  description: Output port for container recovery operations including detecting and recovering from failed agent containers
+  name: IConversationalLoopService
+  description: Application service port for orchestrating conversational feedback loops between agents and reviewers
   attributes:
     protocol: HTTP
     interfaceType: api
   source_reference:
     provenance: extracted
     locations:
-      - file: src/codetoreum/ports/output/container_recovery.py
-        symbol: IAgentContainerRecoveryService
+      - file: src/codetoreum/ports/input/conversational_loop_service.py
+        symbol: IConversationalLoopService
   metadata:
-    created_at: 2026-05-08T12:08:44.493Z
-    updated_at: 2026-05-08T12:08:44.493Z
+    created_at: 2026-05-08T12:08:05.220Z
+    updated_at: 2026-05-08T12:08:05.220Z
     version: 1
 application.applicationinterface.idiscussion-adapter:
   id: 9ad5696c-d5d3-4911-ae15-c4d440980167
@@ -678,6 +438,46 @@ application.applicationinterface.ievent-store:
     created_at: 2026-05-08T12:08:52.628Z
     updated_at: 2026-05-08T12:08:52.628Z
     version: 1
+application.applicationinterface.iexecution-command-port:
+  id: 9cd2b1bc-af8b-42da-be6a-b8ada88afedc
+  path: application.applicationinterface.iexecution-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IExecutionCommandPort
+  description: Input port for execution commands including starting, stopping, and managing agent executions
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/execution_command.py
+        symbol: IExecutionCommandPort
+  metadata:
+    created_at: 2026-05-08T12:08:05.558Z
+    updated_at: 2026-05-08T12:08:05.558Z
+    version: 1
+application.applicationinterface.iexecution-query-port:
+  id: 5040edb1-21c2-452a-ac1a-2cae78308e34
+  path: application.applicationinterface.iexecution-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IExecutionQueryPort
+  description: Input port for execution queries including retrieving execution status and history
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/execution_query.py
+        symbol: IExecutionQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:05.900Z
+    updated_at: 2026-05-08T12:08:05.900Z
+    version: 1
 application.applicationinterface.ifailed-event-store:
   id: 21f07dee-8f49-47e1-8232-51675c91be91
   path: application.applicationinterface.ifailed-event-store
@@ -717,26 +517,6 @@ application.applicationinterface.iidentity-service:
   metadata:
     created_at: 2026-05-08T12:08:59.879Z
     updated_at: 2026-05-08T12:08:59.879Z
-    version: 1
-application.applicationinterface.itracer:
-  id: d779ab09-2e18-4340-8249-c9a23607e2ad
-  path: application.applicationinterface.itracer
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: ITracer
-  description: Output port for distributed tracing providing OpenTelemetry-compatible span creation and context propagation
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/output/i_tracer.py
-        symbol: ITracer
-  metadata:
-    created_at: 2026-05-08T12:09:00.255Z
-    updated_at: 2026-05-08T12:09:00.255Z
     version: 1
 application.applicationinterface.illmprovider:
   id: 5a9637f2-eb2e-4064-9973-7c68c3de8473
@@ -798,6 +578,26 @@ application.applicationinterface.imetrics:
     created_at: 2026-05-08T12:09:07.924Z
     updated_at: 2026-05-08T12:09:07.924Z
     version: 1
+application.applicationinterface.imetrics-query-port:
+  id: fe48af11-1041-42cc-9d9f-75ac3d114829
+  path: application.applicationinterface.imetrics-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IMetricsQueryPort
+  description: Input port for metrics queries including system performance and integration status metrics
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/metrics_query.py
+        symbol: IMetricsQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:06.244Z
+    updated_at: 2026-05-08T12:08:06.244Z
+    version: 1
 application.applicationinterface.imonitored-service:
   id: 9c0973f4-eac7-4eb2-aef6-86d26543fc8b
   path: application.applicationinterface.imonitored-service
@@ -857,6 +657,26 @@ application.applicationinterface.inotifier:
   metadata:
     created_at: 2026-05-08T12:09:09.144Z
     updated_at: 2026-05-08T12:09:09.144Z
+    version: 1
+application.applicationinterface.iorchestration-command-port:
+  id: 99a60a1b-08d9-404c-b7d6-61012e42cf49
+  path: application.applicationinterface.iorchestration-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IOrchestrationCommandPort
+  description: Input port for orchestration commands including triggering workflow executions and board reconciliation
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/orchestration_command.py
+        symbol: IOrchestrationCommandPort
+  metadata:
+    created_at: 2026-05-08T12:08:12.054Z
+    updated_at: 2026-05-08T12:08:12.054Z
     version: 1
 application.applicationinterface.ipipeline-lock-service:
   id: d77273d1-449f-44ca-bc11-8cf37d93737e
@@ -938,26 +758,6 @@ application.applicationinterface.iprreview-cycle:
     created_at: 2026-05-08T12:09:17.980Z
     updated_at: 2026-05-08T12:09:17.980Z
     version: 1
-application.applicationinterface.irepair-cycle-checkpoint-store:
-  id: 4359b6b1-9537-44c2-bac4-3a0d10a546d4
-  path: application.applicationinterface.irepair-cycle-checkpoint-store
-  spec_node_id: application.applicationinterface
-  type: applicationinterface
-  layer_id: application
-  name: IRepairCycleCheckpointStore
-  description: Output port for checkpoint storage and retrieval during repair cycles to enable resumable test-fix loops
-  attributes:
-    protocol: HTTP
-    interfaceType: api
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: src/codetoreum/ports/output/repair_cycle_checkpoint_store.py
-        symbol: IRepairCycleCheckpointStore
-  metadata:
-    created_at: 2026-05-08T12:09:18.406Z
-    updated_at: 2026-05-08T12:09:18.406Z
-    version: 1
 application.applicationinterface.irepair-cycle:
   id: ea94a95e-6c15-44cb-aa92-b40d930494cc
   path: application.applicationinterface.irepair-cycle
@@ -977,6 +777,26 @@ application.applicationinterface.irepair-cycle:
   metadata:
     created_at: 2026-05-08T12:09:18.835Z
     updated_at: 2026-05-08T12:09:18.835Z
+    version: 1
+application.applicationinterface.irepair-cycle-checkpoint-store:
+  id: 4359b6b1-9537-44c2-bac4-3a0d10a546d4
+  path: application.applicationinterface.irepair-cycle-checkpoint-store
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IRepairCycleCheckpointStore
+  description: Output port for checkpoint storage and retrieval during repair cycles to enable resumable test-fix loops
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/repair_cycle_checkpoint_store.py
+        symbol: IRepairCycleCheckpointStore
+  metadata:
+    created_at: 2026-05-08T12:09:18.406Z
+    updated_at: 2026-05-08T12:09:18.406Z
     version: 1
 application.applicationinterface.irepository:
   id: 887774b6-1c9b-475e-ab2a-b592c3a8d95c
@@ -1058,6 +878,26 @@ application.applicationinterface.isystemic-analysis-service:
     created_at: 2026-05-08T12:09:27.411Z
     updated_at: 2026-05-08T12:09:27.411Z
     version: 1
+application.applicationinterface.itask-query-port:
+  id: 7f998e68-6dfc-45c8-ad1f-7da870fc3076
+  path: application.applicationinterface.itask-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: ITaskQueryPort
+  description: Input port for task and execution queries including agent task status and queue position
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/task_query.py
+        symbol: ITaskQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:12.395Z
+    updated_at: 2026-05-08T12:08:12.395Z
+    version: 1
 application.applicationinterface.iticket-system:
   id: dd17486e-e7b8-43e3-ba5f-38b574a389ac
   path: application.applicationinterface.iticket-system
@@ -1077,6 +917,26 @@ application.applicationinterface.iticket-system:
   metadata:
     created_at: 2026-05-08T12:09:27.829Z
     updated_at: 2026-05-08T12:09:27.829Z
+    version: 1
+application.applicationinterface.itracer:
+  id: d779ab09-2e18-4340-8249-c9a23607e2ad
+  path: application.applicationinterface.itracer
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: ITracer
+  description: Output port for distributed tracing providing OpenTelemetry-compatible span creation and context propagation
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/output/i_tracer.py
+        symbol: ITracer
+  metadata:
+    created_at: 2026-05-08T12:09:00.255Z
+    updated_at: 2026-05-08T12:09:00.255Z
     version: 1
 application.applicationinterface.iversion-control-service:
   id: 259bbd98-efa1-4743-8d43-a2a9f920d523
@@ -1118,6 +978,46 @@ application.applicationinterface.iwork-item-branch-tracker:
     created_at: 2026-05-08T12:09:35.417Z
     updated_at: 2026-05-08T12:09:35.417Z
     version: 1
+application.applicationinterface.iwork-item-command-port:
+  id: 1dbdb82b-fc9a-4db4-a65f-178d6b2289b8
+  path: application.applicationinterface.iwork-item-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkItemCommandPort
+  description: Input port for work item commands including creating, updating, and transitioning work items
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/work_item_command.py
+        symbol: IWorkItemCommandPort
+  metadata:
+    created_at: 2026-05-08T12:08:18.835Z
+    updated_at: 2026-05-08T12:08:18.835Z
+    version: 1
+application.applicationinterface.iwork-item-query-port:
+  id: d74d1a1d-5c90-43cc-bc30-baeebdb5fb47
+  path: application.applicationinterface.iwork-item-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkItemQueryPort
+  description: Input port for work item queries including retrieving work item details and status
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/work_item_query.py
+        symbol: IWorkItemQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:19.196Z
+    updated_at: 2026-05-08T12:08:19.196Z
+    version: 1
 application.applicationinterface.iwork-item-service:
   id: 4f42bc27-9196-41b0-a30a-04610c5ecfcf
   path: application.applicationinterface.iwork-item-service
@@ -1137,6 +1037,26 @@ application.applicationinterface.iwork-item-service:
   metadata:
     created_at: 2026-05-08T12:09:35.839Z
     updated_at: 2026-05-08T12:09:35.839Z
+    version: 1
+application.applicationinterface.iworkflow-command-port:
+  id: 8814d355-953a-4889-a7f4-6631400daddb
+  path: application.applicationinterface.iworkflow-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkflowCommandPort
+  description: Input port for workflow commands including creating, starting, and transitioning workflow instances
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/workflow_command.py
+        symbol: IWorkflowCommandPort
+  metadata:
+    created_at: 2026-05-08T12:08:12.742Z
+    updated_at: 2026-05-08T12:08:12.742Z
     version: 1
 application.applicationinterface.iworkflow-config-service:
   id: 1e05f099-6fc3-4131-9d8b-4bdceab4f3b0
@@ -1158,6 +1078,26 @@ application.applicationinterface.iworkflow-config-service:
     created_at: 2026-05-08T12:09:36.257Z
     updated_at: 2026-05-08T12:09:36.257Z
     version: 1
+application.applicationinterface.iworkflow-definition-command-port:
+  id: 8e3c5a06-f9c0-484f-be0b-50f643337386
+  path: application.applicationinterface.iworkflow-definition-command-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkflowDefinitionCommandPort
+  description: Input port for workflow definition commands including creating and updating workflow templates
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/workflow_definition_command.py
+        symbol: IWorkflowDefinitionCommandPort
+  metadata:
+    created_at: 2026-05-08T12:08:13.082Z
+    updated_at: 2026-05-08T12:08:13.082Z
+    version: 1
 application.applicationinterface.iworkflow-orchestrator:
   id: 342d383a-3742-4fef-9234-93af63a2d2fa
   path: application.applicationinterface.iworkflow-orchestrator
@@ -1177,4 +1117,64 @@ application.applicationinterface.iworkflow-orchestrator:
   metadata:
     created_at: 2026-05-08T12:09:36.677Z
     updated_at: 2026-05-08T12:09:36.677Z
+    version: 1
+application.applicationinterface.iworkflow-query-port:
+  id: 8e5af39b-c94d-460e-b3ca-c31f190a7c22
+  path: application.applicationinterface.iworkflow-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkflowQueryPort
+  description: Input port for workflow queries including retrieving workflow definitions and active instances
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/workflow_query.py
+        symbol: IWorkflowQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:13.431Z
+    updated_at: 2026-05-08T12:08:13.431Z
+    version: 1
+application.applicationinterface.iworkflow-run-query-port:
+  id: 867d2b5b-6da1-4295-864f-43b5100a5c54
+  path: application.applicationinterface.iworkflow-run-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkflowRunQueryPort
+  description: Input port for workflow run queries including retrieving run history and execution details
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/workflow_run_query.py
+        symbol: IWorkflowRunQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:18.468Z
+    updated_at: 2026-05-08T12:08:18.468Z
+    version: 1
+application.applicationinterface.iworkspace-query-port:
+  id: d9099ab1-52bb-4898-9dec-8548086e322a
+  path: application.applicationinterface.iworkspace-query-port
+  spec_node_id: application.applicationinterface
+  type: applicationinterface
+  layer_id: application
+  name: IWorkspaceQueryPort
+  description: Input port for workspace queries including retrieving container workspace status and assignments
+  attributes:
+    protocol: HTTP
+    interfaceType: api
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: src/codetoreum/ports/input/workspace_query.py
+        symbol: IWorkspaceQueryPort
+  metadata:
+    created_at: 2026-05-08T12:08:19.644Z
+    updated_at: 2026-05-08T12:08:19.644Z
     version: 1

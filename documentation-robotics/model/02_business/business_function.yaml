@@ -5,8 +5,7 @@ business.businessfunction.event-sourced-audit-trail:
   type: businessfunction
   layer_id: business
   name: Event-Sourced Audit Trail
-  description: Immutable record of all system state changes enabling audit,
-    replay, and debugging
+  description: Immutable record of all system state changes enabling audit, replay, and debugging
   source_reference:
     provenance: inferred
   metadata:

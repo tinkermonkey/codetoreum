@@ -2831,11 +2831,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.board-automation-scenario-a-e2e-cascade
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.board-automation-scenario-b-lock-contention
   target: application.applicationservice.pipeline-lock-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.board-automation-scenario-b-lock-contention
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.board-automation-scenario-c-review-rejection-loop
   target: application.applicationservice.review-service
@@ -2843,11 +2853,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.board-automation-scenario-c-review-rejection-loop
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.board-automation-scenario-d-edge-cases
   target: application.applicationservice.workflow-orchestrator
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.board-automation-scenario-d-edge-cases
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-01-simple-workflow
   target: application.applicationservice.workflow-orchestrator
@@ -2855,11 +2875,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-01-simple-workflow
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-02-parallel-executions
   target: application.applicationservice.agent-scheduler
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-02-parallel-executions
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-03-review-cycle
   target: application.applicationservice.review-service
@@ -2867,11 +2897,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-03-review-cycle
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-04-execution-failure
   target: application.applicationservice.execution-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-04-execution-failure
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-05-complex-workflow
   target: application.applicationservice.workflow-orchestrator
@@ -2879,11 +2919,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-05-complex-workflow
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-06-sdlc-pipeline
   target: application.applicationservice.pipeline-manager
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-06-sdlc-pipeline
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-06b-sdlc-pipeline-with-repair
   target: application.applicationservice.pipeline-manager
@@ -2891,11 +2941,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-06b-sdlc-pipeline-with-repair
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-07-repair-cycle-test-fix-validate
   target: application.applicationservice.agent-execution-recovery-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-07-repair-cycle-test-fix-validate
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-09-queue-position-ordering
   target: application.applicationservice.pipeline-lock-service
@@ -2903,11 +2963,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-09-queue-position-ordering
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-10-agent-execution
   target: application.applicationservice.execution-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-10-agent-execution
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-10b-multi-turn-dialogue
   target: application.applicationservice.conversational-loop-orchestrator
@@ -2915,11 +2985,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-10b-multi-turn-dialogue
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-12-container-failure-recovery
   target: application.applicationservice.container-recovery-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-12-container-failure-recovery
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.scenario-13-multi-project-orchestration
   target: application.applicationservice.multi-project-orchestrator
@@ -2927,11 +3007,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.scenario-13-multi-project-orchestration
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.scenario-environment-repair
   target: application.applicationservice.agent-execution-recovery-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.scenario-environment-repair
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.yaml-scenario-dev-environment-repair
   target: application.applicationservice.agent-execution-recovery-service
@@ -2939,11 +3029,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.yaml-scenario-dev-environment-repair
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.yaml-scenario-failure-recovery
   target: application.applicationservice.container-recovery-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.yaml-scenario-failure-recovery
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.yaml-scenario-planning-design-pipeline
   target: application.applicationservice.pipeline-manager
@@ -2951,11 +3051,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.yaml-scenario-planning-design-pipeline
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.yaml-scenario-planning-design-review-cycle
   target: application.applicationservice.review-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.yaml-scenario-planning-design-review-cycle
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.yaml-scenario-pr-feedback-child-issue
   target: application.applicationservice.feedback-processor
@@ -2963,11 +3073,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.yaml-scenario-pr-feedback-child-issue
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.yaml-scenario-repair-cycle
   target: application.applicationservice.agent-execution-recovery-service
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.yaml-scenario-repair-cycle
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.yaml-scenario-review-cycle
   target: application.applicationservice.review-service
@@ -2975,11 +3095,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.yaml-scenario-review-cycle
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.yaml-scenario-sdlc-pipeline
   target: application.applicationservice.pipeline-manager
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.yaml-scenario-sdlc-pipeline
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcasesketch.yaml-scenario-smoke
   target: application.applicationservice.workflow-orchestrator
@@ -2987,11 +3117,21 @@
   layer: testing
   targetLayer: application
   category: structural
+- source: testing.testcasesketch.yaml-scenario-smoke
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
+  category: structural
 - source: testing.testcasesketch.yaml-scenario-stress-test
   target: application.applicationservice.agent-scheduler
   predicate: tests
   layer: testing
   targetLayer: application
+  category: structural
+- source: testing.testcasesketch.yaml-scenario-stress-test
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: validates
+  layer: testing
   category: structural
 - source: testing.testcoveragemodel.adapter-unit-tests
   target: testing.testcoveragetarget.in-memory-agent-repository
@@ -3195,6 +3335,136 @@
   layer: testing
   targetLayer: motivation
   category: structural
+- source: testing.testcoveragetarget.fake-container-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-agent-repository
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-code-review-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-config-store
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-event-store
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-metrics-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-queue-service
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-storage-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-ticket-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-version-control-service
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.in-memory-workflow-config-service
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.input-port-mock-adapters
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-agent-executor
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-board-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-container-recovery-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-environment-repair-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-event-emitter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-llmadapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-notifier-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-prreview-cycle-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-repair-cycle-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.mock-review-cycle-adapter
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.simulation-application-bootstrap
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.simulation-clock
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.simulation-config
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
+- source: testing.testcoveragetarget.simulation-runner
+  target: testing.coveragerequirement.application-service-90-coverage
+  predicate: composes
+  layer: testing
+  category: structural
 - source: ux.librarycomponent.flow-canvas
   target: ux.librarycomponent.workflow-flow-nodes
   predicate: composes
@@ -3216,6 +3486,11 @@
   predicate: depends-on
   layer: ux
   targetLayer: technology
+  category: structural
+- source: ux.librarycomponent.flow-canvas
+  target: ux.librarycomponent.workflow-flow-nodes
+  predicate: uses
+  layer: ux
   category: structural
 - source: ux.librarycomponent.system-status-header
   target: technology.systemsoftware.tan-stack-query
