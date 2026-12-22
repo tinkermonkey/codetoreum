@@ -5,10 +5,10 @@ application.applicationinterface.iagent-command-port:
   type: applicationinterface
   layer_id: application
   name: IAgentCommandPort
-  description: Input port for agent command operations including registering,
-    updating, and deactivating AI agents
+  description: Input port for agent command operations including registering, updating, and deactivating AI agents
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -25,10 +25,10 @@ application.applicationinterface.iagent-query-port:
   type: applicationinterface
   layer_id: application
   name: IAgentQueryPort
-  description: Input port for agent query operations including retrieving agent
-    details and capabilities
+  description: Input port for agent query operations including retrieving agent details and capabilities
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -47,7 +47,8 @@ application.applicationinterface.iaudit-query-port:
   name: IAuditQueryPort
   description: Input port for querying audit events and accessing the audit trail
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -64,10 +65,10 @@ application.applicationinterface.iauthentication-port:
   type: applicationinterface
   layer_id: application
   name: IAuthenticationPort
-  description: Input port for authentication operations including token validation
-    and user identity resolution
+  description: Input port for authentication operations including token validation and user identity resolution
   attributes:
-    protocol: HTTPS
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -84,10 +85,10 @@ application.applicationinterface.iconfiguration-command-port:
   type: applicationinterface
   layer_id: application
   name: IConfigurationCommandPort
-  description: Input port for configuration commands including creating, updating,
-    and deleting configuration entries
+  description: Input port for configuration commands including creating, updating, and deleting configuration entries
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -104,10 +105,10 @@ application.applicationinterface.iconfiguration-query-port:
   type: applicationinterface
   layer_id: application
   name: IConfigurationQueryPort
-  description: Input port for configuration queries including retrieving project
-    and workflow configuration
+  description: Input port for configuration queries including retrieving project and workflow configuration
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -124,10 +125,10 @@ application.applicationinterface.iconversational-loop-service:
   type: applicationinterface
   layer_id: application
   name: IConversationalLoopService
-  description: Application service port for orchestrating conversational feedback
-    loops between agents and reviewers
+  description: Application service port for orchestrating conversational feedback loops between agents and reviewers
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -144,10 +145,10 @@ application.applicationinterface.iexecution-command-port:
   type: applicationinterface
   layer_id: application
   name: IExecutionCommandPort
-  description: Input port for execution commands including starting, stopping, and
-    managing agent executions
+  description: Input port for execution commands including starting, stopping, and managing agent executions
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -164,10 +165,10 @@ application.applicationinterface.iexecution-query-port:
   type: applicationinterface
   layer_id: application
   name: IExecutionQueryPort
-  description: Input port for execution queries including retrieving execution
-    status and history
+  description: Input port for execution queries including retrieving execution status and history
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -184,10 +185,10 @@ application.applicationinterface.imetrics-query-port:
   type: applicationinterface
   layer_id: application
   name: IMetricsQueryPort
-  description: Input port for metrics queries including system performance and
-    integration status metrics
+  description: Input port for metrics queries including system performance and integration status metrics
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -204,10 +205,10 @@ application.applicationinterface.iorchestration-command-port:
   type: applicationinterface
   layer_id: application
   name: IOrchestrationCommandPort
-  description: Input port for orchestration commands including triggering workflow
-    executions and board reconciliation
+  description: Input port for orchestration commands including triggering workflow executions and board reconciliation
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -224,10 +225,10 @@ application.applicationinterface.itask-query-port:
   type: applicationinterface
   layer_id: application
   name: ITaskQueryPort
-  description: Input port for task and execution queries including agent task
-    status and queue position
+  description: Input port for task and execution queries including agent task status and queue position
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -244,10 +245,10 @@ application.applicationinterface.iworkflow-command-port:
   type: applicationinterface
   layer_id: application
   name: IWorkflowCommandPort
-  description: Input port for workflow commands including creating, starting, and
-    transitioning workflow instances
+  description: Input port for workflow commands including creating, starting, and transitioning workflow instances
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -264,10 +265,10 @@ application.applicationinterface.iworkflow-definition-command-port:
   type: applicationinterface
   layer_id: application
   name: IWorkflowDefinitionCommandPort
-  description: Input port for workflow definition commands including creating and
-    updating workflow templates
+  description: Input port for workflow definition commands including creating and updating workflow templates
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -284,10 +285,10 @@ application.applicationinterface.iworkflow-query-port:
   type: applicationinterface
   layer_id: application
   name: IWorkflowQueryPort
-  description: Input port for workflow queries including retrieving workflow
-    definitions and active instances
+  description: Input port for workflow queries including retrieving workflow definitions and active instances
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -304,10 +305,10 @@ application.applicationinterface.iworkflow-run-query-port:
   type: applicationinterface
   layer_id: application
   name: IWorkflowRunQueryPort
-  description: Input port for workflow run queries including retrieving run
-    history and execution details
+  description: Input port for workflow run queries including retrieving run history and execution details
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -324,10 +325,10 @@ application.applicationinterface.iwork-item-command-port:
   type: applicationinterface
   layer_id: application
   name: IWorkItemCommandPort
-  description: Input port for work item commands including creating, updating, and
-    transitioning work items
+  description: Input port for work item commands including creating, updating, and transitioning work items
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -344,10 +345,10 @@ application.applicationinterface.iwork-item-query-port:
   type: applicationinterface
   layer_id: application
   name: IWorkItemQueryPort
-  description: Input port for work item queries including retrieving work item
-    details and status
+  description: Input port for work item queries including retrieving work item details and status
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -364,10 +365,10 @@ application.applicationinterface.iworkspace-query-port:
   type: applicationinterface
   layer_id: application
   name: IWorkspaceQueryPort
-  description: Input port for workspace queries including retrieving container
-    workspace status and assignments
+  description: Input port for workspace queries including retrieving container workspace status and assignments
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -384,10 +385,10 @@ application.applicationinterface.iactive-workflow-run-registry:
   type: applicationinterface
   layer_id: application
   name: IActiveWorkflowRunRegistry
-  description: Output port for tracking active workflow runs per work item,
-    preventing duplicate concurrent executions
+  description: Output port for tracking active workflow runs per work item, preventing duplicate concurrent executions
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -404,10 +405,10 @@ application.applicationinterface.iagent-executor:
   type: applicationinterface
   layer_id: application
   name: IAgentExecutor
-  description: Output port for triggering and managing agent execution within
-    containerized environments
+  description: Output port for triggering and managing agent execution within containerized environments
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -424,10 +425,10 @@ application.applicationinterface.iagent-repository:
   type: applicationinterface
   layer_id: application
   name: IAgentRepository
-  description: Output port repository interface for Agent domain objects,
-    providing CRUD access to agent definitions
+  description: Output port repository interface for Agent domain objects, providing CRUD access to agent definitions
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -444,10 +445,10 @@ application.applicationinterface.iboard-service:
   type: applicationinterface
   layer_id: application
   name: IBoardService
-  description: Output port for board management with event emission and
-    monitoring, abstracting GitHub project board operations
+  description: Output port for board management with event emission and monitoring, abstracting GitHub project board operations
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -464,10 +465,10 @@ application.applicationinterface.ibranch-resolution-service:
   type: applicationinterface
   layer_id: application
   name: IBranchResolutionService
-  description: Output port for resolving VCS branch names for work items with
-    event emission capability
+  description: Output port for resolving VCS branch names for work items with event emission capability
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -484,10 +485,10 @@ application.applicationinterface.icipipeline-service:
   type: applicationinterface
   layer_id: application
   name: ICIPipelineService
-  description: Output port for CI pipeline management with event emission and
-    monitoring, abstracting CI/CD system interactions
+  description: Output port for CI pipeline management with event emission and monitoring, abstracting CI/CD system interactions
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -504,10 +505,10 @@ application.applicationinterface.icode-review-service:
   type: applicationinterface
   layer_id: application
   name: ICodeReviewService
-  description: Output port for code review management with event emission,
-    abstracting GitHub pull request review operations
+  description: Output port for code review management with event emission, abstracting GitHub pull request review operations
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -524,10 +525,10 @@ application.applicationinterface.iconfig-store:
   type: applicationinterface
   layer_id: application
   name: IConfigStore
-  description: Output port interface for configuration storage, providing
-    read/write access to project and system configuration
+  description: Output port interface for configuration storage, providing read/write access to project and system configuration
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -544,10 +545,10 @@ application.applicationinterface.icontainer:
   type: applicationinterface
   layer_id: application
   name: IContainer
-  description: Output port for container orchestration including starting,
-    stopping, and executing commands in agent containers
+  description: Output port for container orchestration including starting, stopping, and executing commands in agent containers
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -564,10 +565,10 @@ application.applicationinterface.iagent-container-recovery-service:
   type: applicationinterface
   layer_id: application
   name: IAgentContainerRecoveryService
-  description: Output port for container recovery operations including detecting
-    and recovering from failed agent containers
+  description: Output port for container recovery operations including detecting and recovering from failed agent containers
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -584,10 +585,10 @@ application.applicationinterface.idiscussion-adapter:
   type: applicationinterface
   layer_id: application
   name: IDiscussionAdapter
-  description: Output port for discussion and comment management with event
-    emission, abstracting GitHub comment operations
+  description: Output port for discussion and comment management with event emission, abstracting GitHub comment operations
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -604,10 +605,10 @@ application.applicationinterface.iencryption-service:
   type: applicationinterface
   layer_id: application
   name: IEncryptionService
-  description: Output port for encryption operations including encrypting and
-    decrypting sensitive configuration values
+  description: Output port for encryption operations including encrypting and decrypting sensitive configuration values
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -624,10 +625,10 @@ application.applicationinterface.ienvironment-repair-service:
   type: applicationinterface
   layer_id: application
   name: IEnvironmentRepairService
-  description: Output port for environment repair operations including diagnosing
-    and repairing broken agent execution environments
+  description: Output port for environment repair operations including diagnosing and repairing broken agent execution environments
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -644,10 +645,10 @@ application.applicationinterface.ievent-emitter:
   type: applicationinterface
   layer_id: application
   name: IEventEmitter
-  description: Output port for event emission capability, allowing adapters to
-    publish domain events to the event bus
+  description: Output port for event emission capability, allowing adapters to publish domain events to the event bus
   attributes:
     protocol: AMQP
+    interfaceType: message-channel
   source_reference:
     provenance: extracted
     locations:
@@ -664,10 +665,10 @@ application.applicationinterface.ievent-store:
   type: applicationinterface
   layer_id: application
   name: IEventStore
-  description: Output port for event sourcing and persistence, storing and
-    retrieving immutable domain events in Redis
+  description: Output port for event sourcing and persistence, storing and retrieving immutable domain events in Redis
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -684,10 +685,10 @@ application.applicationinterface.ifailed-event-store:
   type: applicationinterface
   layer_id: application
   name: IFailedEventStore
-  description: Output port for storing and managing failed events (dead letter
-    queue) for retry and debugging
+  description: Output port for storing and managing failed events (dead letter queue) for retry and debugging
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -704,10 +705,10 @@ application.applicationinterface.iidentity-service:
   type: applicationinterface
   layer_id: application
   name: IIdentityService
-  description: Output port for bot identity queries, resolving the bot user ID for
-    filtering self-triggered events
+  description: Output port for bot identity queries, resolving the bot user ID for filtering self-triggered events
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -724,10 +725,10 @@ application.applicationinterface.itracer:
   type: applicationinterface
   layer_id: application
   name: ITracer
-  description: Output port for distributed tracing providing
-    OpenTelemetry-compatible span creation and context propagation
+  description: Output port for distributed tracing providing OpenTelemetry-compatible span creation and context propagation
   attributes:
     protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -744,10 +745,10 @@ application.applicationinterface.illmprovider:
   type: applicationinterface
   layer_id: application
   name: ILLMProvider
-  description: Output port for Large Language Model providers, abstracting Claude
-    Code API and other LLM integrations
+  description: Output port for Large Language Model providers, abstracting Claude Code API and other LLM integrations
   attributes:
-    protocol: HTTPS
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -764,10 +765,10 @@ application.applicationinterface.imessage-broker:
   type: applicationinterface
   layer_id: application
   name: IMessageBroker
-  description: Output port for pub/sub message broker for distributed event
-    distribution across services
+  description: Output port for pub/sub message broker for distributed event distribution across services
   attributes:
     protocol: AMQP
+    interfaceType: message-channel
   source_reference:
     provenance: extracted
     locations:
@@ -784,10 +785,10 @@ application.applicationinterface.imetrics:
   type: applicationinterface
   layer_id: application
   name: IMetrics
-  description: Output port for metrics collection including recording counters,
-    gauges, and histograms for Prometheus
+  description: Output port for metrics collection including recording counters, gauges, and histograms for Prometheus
   attributes:
     protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -804,10 +805,10 @@ application.applicationinterface.imonitored-service:
   type: applicationinterface
   layer_id: application
   name: IMonitoredService
-  description: Output port for standard monitoring lifecycle for event-emitting
-    services including health and metrics
+  description: Output port for standard monitoring lifecycle for event-emitting services including health and metrics
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -824,10 +825,10 @@ application.applicationinterface.imulti-project-orchestrator:
   type: applicationinterface
   layer_id: application
   name: IMultiProjectOrchestrator
-  description: Output port for orchestrating workflows across multiple GitHub
-    projects simultaneously
+  description: Output port for orchestrating workflows across multiple GitHub projects simultaneously
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -844,10 +845,10 @@ application.applicationinterface.inotifier:
   type: applicationinterface
   layer_id: application
   name: INotifier
-  description: Output port for sending notifications to external channels
-    including Slack and email
+  description: Output port for sending notifications to external channels including Slack and email
   attributes:
-    protocol: HTTPS
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -864,10 +865,10 @@ application.applicationinterface.ipipeline-lock-service:
   type: applicationinterface
   layer_id: application
   name: IPipelineLockService
-  description: Output port for pipeline lock management with event emission,
-    preventing concurrent execution on the same work item
+  description: Output port for pipeline lock management with event emission, preventing concurrent execution on the same work item
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -884,10 +885,10 @@ application.applicationinterface.ipipeline-queue-service:
   type: applicationinterface
   layer_id: application
   name: IPipelineQueueService
-  description: Output port for pipeline queue management, ordering and scheduling
-    work items for agent execution
+  description: Output port for pipeline queue management, ordering and scheduling work items for agent execution
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -904,10 +905,10 @@ application.applicationinterface.iproject-manager-service:
   type: applicationinterface
   layer_id: application
   name: IProjectManagerService
-  description: Output port for managing multiple project configurations including
-    registration and lifecycle management
+  description: Output port for managing multiple project configurations including registration and lifecycle management
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -924,10 +925,10 @@ application.applicationinterface.iprreview-cycle:
   type: applicationinterface
   layer_id: application
   name: IPRReviewCycle
-  description: Output port for PR review cycle operations including maker-checker
-    review workflows on pull requests
+  description: Output port for PR review cycle operations including maker-checker review workflows on pull requests
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -944,10 +945,10 @@ application.applicationinterface.irepair-cycle-checkpoint-store:
   type: applicationinterface
   layer_id: application
   name: IRepairCycleCheckpointStore
-  description: Output port for checkpoint storage and retrieval during repair
-    cycles to enable resumable test-fix loops
+  description: Output port for checkpoint storage and retrieval during repair cycles to enable resumable test-fix loops
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -964,10 +965,10 @@ application.applicationinterface.irepair-cycle:
   type: applicationinterface
   layer_id: application
   name: IRepairCycle
-  description: Output port for repair cycle operations including running
-    test-fix-validate iteration loops
+  description: Output port for repair cycle operations including running test-fix-validate iteration loops
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -984,10 +985,10 @@ application.applicationinterface.irepository:
   type: applicationinterface
   layer_id: application
   name: IRepository
-  description: Output port for source code repository operations including
-    cloning, committing, and pushing changes
+  description: Output port for source code repository operations including cloning, committing, and pushing changes
   attributes:
-    protocol: HTTPS
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1004,10 +1005,10 @@ application.applicationinterface.ireview-cycle:
   type: applicationinterface
   layer_id: application
   name: IReviewCycle
-  description: Output port for review cycle operations including maker-checker
-    iteration loops with feedback processing
+  description: Output port for review cycle operations including maker-checker iteration loops with feedback processing
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1024,10 +1025,10 @@ application.applicationinterface.istorage:
   type: applicationinterface
   layer_id: application
   name: IStorage
-  description: Output port for file and object storage including reading, writing,
-    and managing artifact files
+  description: Output port for file and object storage including reading, writing, and managing artifact files
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1044,10 +1045,10 @@ application.applicationinterface.isystemic-analysis-service:
   type: applicationinterface
   layer_id: application
   name: ISystemicAnalysisService
-  description: Output port for systemic analysis of test failures to determine
-    root cause classification for repair routing
+  description: Output port for systemic analysis of test failures to determine root cause classification for repair routing
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1064,10 +1065,10 @@ application.applicationinterface.iticket-system:
   type: applicationinterface
   layer_id: application
   name: ITicketSystem
-  description: Output port for ticket/issue management systems, abstracting GitHub
-    Issues and other ticketing platforms
+  description: Output port for ticket/issue management systems, abstracting GitHub Issues and other ticketing platforms
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1084,10 +1085,10 @@ application.applicationinterface.iversion-control-service:
   type: applicationinterface
   layer_id: application
   name: IVersionControlService
-  description: Output port for version control operations including creating
-    branches, committing changes, and managing PRs
+  description: Output port for version control operations including creating branches, committing changes, and managing PRs
   attributes:
-    protocol: HTTPS
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1104,10 +1105,10 @@ application.applicationinterface.iwork-item-branch-tracker:
   type: applicationinterface
   layer_id: application
   name: IWorkItemBranchTracker
-  description: Output port for tracking the VCS branch associated with each work
-    item during processing
+  description: Output port for tracking the VCS branch associated with each work item during processing
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1124,10 +1125,10 @@ application.applicationinterface.iwork-item-service:
   type: applicationinterface
   layer_id: application
   name: IWorkItemService
-  description: Output port for work item management with event emission,
-    abstracting work item CRUD and state transitions
+  description: Output port for work item management with event emission, abstracting work item CRUD and state transitions
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1144,10 +1145,10 @@ application.applicationinterface.iworkflow-config-service:
   type: applicationinterface
   layer_id: application
   name: IWorkflowConfigService
-  description: Output port for storing and retrieving board workflow templates
-    defining stage transitions and agent assignments
+  description: Output port for storing and retrieving board workflow templates defining stage transitions and agent assignments
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -1164,10 +1165,10 @@ application.applicationinterface.iworkflow-orchestrator:
   type: applicationinterface
   layer_id: application
   name: IWorkflowOrchestrator
-  description: Output port for orchestrating workflows within a project including
-    triggering stage transitions and agent scheduling
+  description: Output port for orchestrating workflows within a project including triggering stage transitions and agent scheduling
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
